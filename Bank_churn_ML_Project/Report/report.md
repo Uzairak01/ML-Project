@@ -1,6 +1,6 @@
 # Bank Customer Exit Prediction: A Leakage-Safe Comparison of Linear, Instance-Based, and Ensemble Classifiers
 
-**Authors:** Uzair Ahmad Khan, Sayed Farasat Ali Chisti  
+**Authors:** Uzair Ahmad Khan, Syed Farasat Ali Chisti  
 **Course:** Machine Learning Project  
 **Date:** 30 November 2026
 
